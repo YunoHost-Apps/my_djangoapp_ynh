@@ -70,7 +70,7 @@ extract_project() {
     # Extract based on format (like ynh_setup_source but simplified)
     case "$src_format" in
         "zip")
-            if ! unzip -q "$filename" -d "$install_dir"; then
+            if ! unzip -o -q "$filename" -d "$install_dir"; then
                 echo "Error: Failed to extract zip file"
                 return 1
             fi
